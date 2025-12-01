@@ -1,0 +1,16 @@
+name: geo-grace
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - geopandas>=0.14
+  - rioxarray
+  - rasterio
+  - pyproj
+  - cartopy
+  - geoviews
+  - panel
+  - hvplot
+  - xarray
+  - h5py
+  - shapely>=2.0
